@@ -132,6 +132,10 @@ The four keys with arrows printed on them: `;` up, `,` left, `.` down, `/` right
 | Phone hotspot will not connect | Use 2.4 GHz and WPA2-Personal, Latin SSID/password, keep the hotspot screen open |
 | Network asks for a login page | Captive portals cannot be used from the device. Use a phone hotspot or ask the admin to whitelist the MAC shown in Wi-Fi Manager |
 
+> **Supported Devices & Roadmap:** Currently compatible with **M5Stack Cardputer / Cardputer ADV** (ESP32-S3). Support for other M5Stack devices and platforms is coming soon!
+
+
+
 ## Status and credits
 
 A hobby project. The sketch is compile-checked against stubs of the Arduino/M5 APIs, but not every board and
