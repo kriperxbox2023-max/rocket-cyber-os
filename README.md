@@ -1,5 +1,7 @@
 # M5 CYBER-OS (ROCKET)
 
+Made in Russia | Full English & Russian support (built-in RU/EN keyboard layout in chat).
+
 An all-in-one firmware for the **M5Stack Cardputer / Cardputer ADV**: an AI terminal that can search the web,
 a virtual pet, eight games, a toolbox, clock/calendar/weather and a Wi-Fi manager, wrapped in a smooth,
 animated icon menu. One sketch, no PC needed after flashing.
