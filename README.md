@@ -139,6 +139,4 @@ A hobby project. The sketch is compile-checked against stubs of the Arduino/M5 A
 library version has been tested. Issues and pull requests are welcome.
 Developed with the help of Claude (Anthropic).
 
-## License
 
-MIT, see [LICENSE](LICENSE). Replace `<YOUR NAME>` with your name before publishing.
