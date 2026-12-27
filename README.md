@@ -70,10 +70,7 @@ Notes: `/web on|off` and the spending counter are stored in `/scores.json` and o
 
 ### Providers
 
-* **OpenRouter** (default) and other OpenAI-compatible APIs work for chat, comments, memory, etc.
-* **[Polza.ai](https://polza.ai)** additionally enables the model-driven **web search** (`polza:web_search`, `polza:web_fetch`
-  server tools) and reports the real price of each request. Searches are billed by the provider.
-  Web search is only sent when `api_url` contains `polza.ai`.
+OpenRouter (default) and any other OpenAI-compatible API providers (OpenAI, DeepSeek, Groq, local LLMs, etc.) work for chat, comments, memory, and more. Just change `api_url`, `api_key`, and `model` in `config.json` to match your chosen service. Model-driven web search works on providers that support server-side search tools.
 
 ## Controls
 
